@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "profile": "https://orcid.org/0000-0003-3088-8429",
   "publications": [
     {
@@ -60,8 +60,8 @@
     },
     {
       "title": "Tracking the polyclonal neutralizing antibody response to a dengue virus serotype 1 type-specific epitope across two populations in Asia and the Americas",
-      "authors": "",
-      "venue": "Scientific reports",
+      "authors": "Daniela V. Andrade, Colin Warnes, Ellen Young, Leah C. Katzelnick, Angel Balmaseda, Aravinda M. de Silva, Ralph S. Baric, Eva Harris",
+      "venue": "Scientific Reports",
       "year": 2019,
       "preprint": false,
       "url": "https://doi.org/10.1038/s41598-019-52511-z"
