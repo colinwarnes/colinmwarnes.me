@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <div class="topbar">
@@ -25,6 +25,7 @@
     <nav class="sidebar" aria-label="Contents">
       <a href="#overview">Overview</a>
       <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#education">Education</a>
       <a href="#publications">Publications</a>
       <a href="#awards">Awards</a>
@@ -62,6 +63,7 @@
             <div class="row"><strong>Imperial College London</strong><span>2024 – present</span></div>
             <div class="sub">PhD Candidate, Clinical Medicine Research (Public Health)</div>
             <p>Bayesian regression and within-host models of viral biomarker kinetics during infection.</p>
+            <p class="more"><a href="#p-meta-analysis">Meta-analysis of viral load and NS1</a> · <a href="#p-within-host">Within-host model</a></p>
           </li>
           <li>
             <div class="row"><strong>Glyphic Biotechnologies</strong><span>2022 – 2024</span></div>
@@ -72,13 +74,166 @@
             <div class="row"><strong>Oxford University Clinical Research Unit</strong><span>2021, 2022</span></div>
             <div class="sub">CGPH Research Fellow · Ho Chi Minh City, Vietnam</div>
             <p>Established on-site assays for biomarkers implicated in dengue virus infection.</p>
+            <p class="more"><a href="#p-oucru">On-site dengue biomarker assays</a></p>
           </li>
           <li>
-            <div class="row"><strong>UC Berkeley, Harris Lab</strong><span>2020 – 2022</span></div>
-            <div class="sub">Graduate Student Researcher</div>
+            <div class="row"><strong>UC Berkeley, Harris Lab</strong><span>2018 – 2022</span></div>
+            <div class="sub">Lab Technician · Graduate Student Researcher</div>
             <p>Characterised chikungunya disease in a Nicaraguan cohort; built low-cost dengue (DENV1–4) and yellow fever NS1 capture ELISAs used across Nicaragua, Ecuador, Vietnam and Brazil.</p>
+            <p class="more"><a href="#p-ns1-elisa">NS1 capture ELISAs</a> · <a href="#p-chikungunya">Chikungunya arthralgia</a> · <a href="#p-dissemination">NS1 and viral dissemination</a></p>
           </li>
         </ul>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <p class="note intro">Select a figure to view it full size.</p>
+
+        <article class="project" id="p-meta-analysis">
+          <div class="row"><h3>Kinetics and magnitude of viral load and NS1: a systematic review and meta-analysis</h3><span>2024 – present</span></div>
+          <div class="sub">Imperial College London</div>
+          <p>
+            We carried out a systematic review and meta-analysis of viral load and non-structural protein 1 (NS1)
+            measured at sequential timepoints in dengue patients. Using a Bayesian linear regression model, we estimated
+            the kinetics and magnitude of both biomarkers over the course of infection, with covariates that may explain
+            their variability: infecting serotype, serostatus, severity classification, sex and age. The analysis
+            describes the window in which each biomarker can be detected and examines how biomarker levels relate to
+            severity and plasma leakage.
+          </p>
+          <div class="figs">
+            <figure style="--ar: 5.049">
+              <a href="images/projects/review-overview.png"><img src="images/projects/review-overview.png" alt="Study overview: dengue patients sampled at two or more timepoints; viral load quantified by nucleic acid amplification and NS1 by immunoassay; systematic review screening 2,687 titles and abstracts, 362 full texts and 52 studies in the synthesis; a model of biomarker kinetics and magnitude against time since illness onset; covariate results for serotype, serostatus, severity, sex and age; and implications for diagnosis, outcome prediction, therapeutic timing and endpoint analysis." width="2600" height="515" loading="lazy"></a>
+              <figcaption>Study overview, from serial patient samples and biomarker quantification, through screening (2,687 → 362 → 52 studies), to modelling of kinetics and magnitude, covariate results and implications.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project" id="p-within-host">
+          <div class="row"><h3>Within-host model of dengue virus dynamics</h3><span>2024 – present</span></div>
+          <div class="sub">Imperial College London</div>
+          <p>
+            NS1 plays a key role in dengue virus infection. It interacts directly with the virion
+            (<a href="https://doi.org/10.1371/journal.ppat.1013811">Puerta-Guardo, Biering <em>et al.</em>, 2025</a>), diverts
+            the host immune response, disrupts endothelial barriers and the processes that repair them, and contributes
+            to viral dissemination. Viral dynamics models describe how infection progresses within the host, drawing on
+            biomarker data such as viral RNA, NS1 and immune markers, including antibodies and cytokines. Here we model
+            the dynamics of infection, and the role NS1 plays in promoting it, in a cohort of hospitalised patients with
+            non-severe dengue treated at the Oxford University Clinical Research Unit (OUCRU) in Ho Chi Minh City, Vietnam.
+          </p>
+          <div class="figs">
+            <figure style="--ar: 1.445">
+              <a href="images/projects/within-host-model.png"><img src="images/projects/within-host-model.png" alt="Compartmental model diagram: target cells become infected cells at rate beta P V; infected cells produce virions and NS1; IgM and IgG expand in response to infection; each compartment decays." width="1400" height="969" loading="lazy"></a>
+              <figcaption>Model structure: target (T) and infected (I) cells, virions (V), NS1 (P), IgM (M) and IgG (G).</figcaption>
+            </figure>
+            <figure style="--ar: 1.8">
+              <a href="images/projects/within-host-simulation.png"><img src="images/projects/within-host-simulation.png" alt="Six panels of simulated trajectories against days since symptom onset: healthy cells dip and recover, infected cells and virus peak around day 1 to 2, IgM and IgG rise and plateau by day 5, and NS1 peaks around day 2 then declines." width="1800" height="1000" loading="lazy"></a>
+              <figcaption>Simulated trajectories for one individual, by days since symptom onset.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project" id="p-oucru">
+          <div class="row"><h3>On-site assays for dengue biomarkers</h3><span>2021, 2022</span></div>
+          <div class="sub">Oxford University Clinical Research Unit · Ho Chi Minh City, Vietnam</div>
+          <p>
+            I established on-site assays for biomarkers involved in dengue virus infection. These included an assay to
+            measure NS1 levels, and early work on an assay for the expression of a cell receptor now known to play a key
+            role in NS1-mediated vascular leakage. Target labels in the blot are redacted because the findings are
+            unpublished.
+          </p>
+          <div class="figs">
+            <figure style="--ar: 2.4">
+              <a href="images/projects/oucru-ns1-elisa.png"><img src="images/projects/oucru-ns1-elisa.png" alt="Left: NS1 ELISA standard curves for DENV1 to 4, with limits of detection of 0.061 ng/mL for DENV2 and 0.488 ng/mL for DENV1, 3 and 4. Right: capture protocol tested on a flavivirus NS1 panel; only DENV1 to 4 give signal, with no signal for Zika, West Nile, Japanese encephalitis, Usutu, tick-borne encephalitis, Wesselsbron or yellow fever NS1." width="1800" height="750" loading="lazy"></a>
+              <figcaption>NS1 capture ELISA: standard curves for DENV1–4 and specificity across a flavivirus NS1 panel.</figcaption>
+            </figure>
+            <figure style="--ar: 0.95">
+              <a href="images/projects/oucru-blot-redacted.jpg"><img src="images/projects/oucru-blot-redacted.jpg" alt="Western blot time course of cells untreated or treated with NS1 from 0 to 24 hours, with two redacted target proteins and an actin loading control." width="1000" height="1053" loading="lazy"></a>
+              <figcaption>Time course after NS1 treatment (labels redacted).</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project" id="p-ns1-elisa">
+          <div class="row"><h3>NS1 capture ELISAs for yellow fever and dengue</h3><span>2018 – 2022</span></div>
+          <div class="sub">UC Berkeley, Harris Lab</div>
+          <p>
+            I developed two NS1 capture ELISAs: one for yellow fever virus (YFV) NS1 and one for dengue virus serotypes
+            1–4 (DENV1–4). The YFV assay was used to show, for the first time, that YFV NS1 levels correlate with markers
+            of vascular leakage. The DENV1–4 assay was established in three countries (Vietnam, Nicaragua and Ecuador),
+            and the data it generated are being used to characterise NS1 at each site and in the
+            <a href="#p-meta-analysis">meta-analysis of NS1 kinetics</a>.
+          </p>
+          <div class="figs">
+            <figure style="--ar: 1.145">
+              <a href="images/projects/yfv-ns1-syndecan.png"><img src="images/projects/yfv-ns1-syndecan.png" alt="Scatter plot of YFV NS1 against syndecan-1 in patient serum, showing a positive correlation (r = 0.40, p = 0.003)." width="1000" height="873" loading="lazy"></a>
+              <figcaption>YFV NS1 correlates with syndecan-1, a marker of endothelial damage.</figcaption>
+            </figure>
+            <figure style="--ar: 2.0">
+              <a href="images/projects/denv-ns1-sites.png"><img src="images/projects/denv-ns1-sites.png" alt="Box plots of NS1 concentration by serotype across five settings: hospital cohorts in Vietnam, Nicaragua and Ecuador, national surveillance in Nicaragua and community surveillance in Ecuador." width="1800" height="900" loading="lazy"></a>
+              <figcaption>DENV1–4 NS1 levels by serotype across sites in Vietnam, Nicaragua and Ecuador.</figcaption>
+            </figure>
+          </div>
+          <p class="cite">de Sousa FTG, <strong>Warnes CM</strong>, <em>et al.</em> <a href="https://doi.org/10.1016/j.ebiom.2024.105409"><em>eBioMedicine</em>, 2024</a>.</p>
+        </article>
+
+        <article class="project" id="p-chikungunya">
+          <div class="row"><h3>Post-acute chikungunya arthralgia in children and adults</h3><span>2018 – 2022</span></div>
+          <div class="sub">UC Berkeley, Harris Lab</div>
+          <p>
+            I characterised the acute and post-acute clinical profile of arthralgia (joint pain) in children and adults
+            with chikungunya in a Nicaraguan cohort. Arthralgia persisted in both age groups but presented differently:
+            children had more symptoms in the lower limbs. It could also last for months in children, at a key stage of
+            their development.
+          </p>
+          <div class="figs">
+            <figure style="--ar: 1.4">
+              <a href="images/projects/chikv-arthralgia-phase.png"><img src="images/projects/chikv-arthralgia-phase.png" alt="Modelled prevalence of acute, interim and chronic arthralgia by age: acute arthralgia falls from about 53% in young children to about 6% by age 55, while chronic arthralgia rises from about 18% to about 61%." width="1400" height="1000" loading="lazy"></a>
+              <figcaption>Prevalence of each disease phase by age.</figcaption>
+            </figure>
+            <figure style="--ar: 1.24">
+              <a href="images/projects/chikv-arthralgia-survival.png"><img src="images/projects/chikv-arthralgia-survival.png" alt="Curves of the percentage of participants not reporting arthralgia over 630 days after fever onset, by age group: about 74% of 0 to 4 year olds remain free of arthralgia, compared with about 42% of those aged 16 and over." width="951" height="767" loading="lazy"></a>
+              <figcaption>Participants not reporting arthralgia, by age group and days after fever onset.</figcaption>
+            </figure>
+          </div>
+          <p class="cite"><strong>Warnes CM</strong>, <em>et al.</em> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10962812/"><em>PLOS Neglected Tropical Diseases</em>, 2024</a>.</p>
+        </article>
+
+        <article class="project" id="p-dissemination">
+          <div class="row"><h3>NS1, viral dissemination and anti-NS1 antibodies</h3><span>2018 – 2022</span></div>
+          <div class="sub">UC Berkeley, Harris Lab</div>
+          <p>
+            I investigated how NS1 promotes viral dissemination across cell barriers using a Transwell system: human
+            endothelial cells formed the barrier, and Vero cells beneath it represented tissue at risk of infection once
+            the virus had crossed the vasculature.
+          </p>
+          <p>
+            Alongside this, I worked with the University of Montana to test whether anti-NS1 IgY antibodies could protect
+            against NS1 activity. We characterised IgY binding to NS1 and used a competition assay to confirm that the
+            IgY does not cross-react with the envelope (E) protein: it did not displace the anti-E antibody 4G2, whereas a
+            control anti-E antibody did. We saw very slight IgY binding to the virion, most likely because virion–NS1
+            complexes survive purification; consistent with this, NS1 binds virions directly in a pull-down assay.
+          </p>
+          <div class="figs solo">
+            <figure style="--ar: 1.191">
+              <a href="images/projects/ns1-dissemination.jpg"><img src="images/projects/ns1-dissemination.jpg" alt="Transwell schematic and results: NS1 from dengue and other flaviviruses lowers transendothelial electrical resistance in three human endothelial cell types and increases the amount of virus crossing the barrier." width="1546" height="1298" loading="lazy"></a>
+              <figcaption>NS1 reduces endothelial barrier integrity (TEER) and increases virus crossing in a Transwell model (Puerta-Guardo, Biering <em>et al.</em>, Fig. 2).</figcaption>
+            </figure>
+          </div>
+          <div class="figs">
+            <figure style="--ar: 1.589">
+              <a href="images/projects/igy-competition.jpg"><img src="images/projects/igy-competition.jpg" alt="Competition assay: relative 4G2 binding stays near 1 across concentrations of anti-NS1 IgYs NS1-1 and NS1-8 and naive IgY, but falls towards 0 with the mouse anti-E antibody 1M7." width="1200" height="755" loading="lazy"></a>
+              <figcaption>Anti-NS1 IgYs do not compete with the anti-E antibody 4G2; the anti-E control 1M7 does (O'Donnell, Espinosa <em>et al.</em>, Fig. 2F).</figcaption>
+            </figure>
+            <figure style="--ar: 1.255">
+              <a href="images/projects/ns1-virion-binding.jpg"><img src="images/projects/ns1-virion-binding.jpg" alt="Pull-down assay: His-tagged DENV or ZIKV NS1 on nickel resin captures purified DENV and ZIKV virions well above virus-only and BSA controls." width="1600" height="1275" loading="lazy"></a>
+              <figcaption>NS1 binds DENV and ZIKV virions in a pull-down assay (Puerta-Guardo, Biering <em>et al.</em>, Fig. 5).</figcaption>
+            </figure>
+          </div>
+          <p class="cite">
+            Puerta-Guardo H, Biering SB, <em>et al.</em> <a href="https://doi.org/10.1371/journal.ppat.1013811"><em>PLOS Pathogens</em>, 2025</a>
+            · O'Donnell KL, Espinosa DA, <em>et al.</em> <a href="https://doi.org/10.1016/j.antiviral.2020.104923"><em>Antiviral Research</em>, 2020</a>.
+          </p>
+        </article>
       </section>
 
       <section id="education">
@@ -172,9 +327,14 @@
       <footer>© 2026 Colin M. Warnes</footer>
     </main>
   </div>
+  <dialog class="lightbox" id="lightbox" aria-label="Figure">
+    <button type="button" class="lightbox-close" aria-label="Close">×</button>
+    <img alt="">
+  </dialog>
   <!-- Bump ?v= when changing these files so browsers don't mix new HTML with cached CSS/JS -->
   <script src="publications.js?v=2"></script>
   <script src="nav.js?v=2"></script>
   <script src="contact.js?v=1"></script>
+  <script src="projects.js?v=1"></script>
 </body>
 </html>

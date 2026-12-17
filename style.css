@@ -255,3 +255,67 @@ footer {
   .photos { flex-direction: column; }
   .photos .portrait, .photos .landscape { flex: none; width: 100%; }
 }
+
+/* Projects: one article per project, figures in rows. Each figure's flex-grow is its
+   aspect ratio (--ar = width / height), so figures in a row come out the same height. */
+.intro { margin: -8px 0 20px; }
+.project + .project {
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid var(--rule);
+}
+.project h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--heading);
+}
+.project p { margin: 10px 0 0; }
+.more { font-size: 0.9rem; }
+.cite { color: var(--muted); font-size: 0.9rem; }
+.cite strong { font-weight: 600; }
+
+.figs { display: flex; align-items: flex-start; gap: 16px; margin-top: 16px; }
+.figs figure { margin: 0; min-width: 0; flex: var(--ar, 1) 1 0; }
+.figs a { display: block; cursor: zoom-in; }
+.figs img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.figs a:hover img, .figs a:focus-visible img { border-color: var(--link); }
+.figs figcaption { color: var(--muted); font-size: 0.85rem; line-height: 1.5; padding-top: 6px; }
+/* A lone figure that isn't wide doesn't need the full column */
+.figs.solo figure { flex: 0 1 560px; }
+
+.lightbox {
+  max-width: 96vw;
+  max-height: 94vh;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+  overflow: auto;
+  cursor: zoom-out;
+}
+.lightbox::backdrop { background: rgba(20, 28, 42, 0.8); }
+.lightbox img { display: block; max-width: 94vw; max-height: 90vh; width: auto; height: auto; margin: 2vh 1vw; }
+.lightbox-close {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  font: 600 1.6rem/1 Inter, sans-serif;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+@media (max-width: 520px) {
+  .figs { flex-direction: column; }
+  .figs figure, .figs.solo figure { flex: none; width: 100%; }
+}
