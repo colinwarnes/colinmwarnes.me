@@ -289,8 +289,6 @@ footer {
 }
 .figs a:hover img, .figs a:focus-visible img { border-color: var(--link); }
 .figs figcaption { color: var(--muted); font-size: 0.85rem; line-height: 1.5; padding-top: 6px; }
-/* A lone figure that isn't wide doesn't need the full column */
-.figs.solo figure { flex: 0 1 560px; }
 
 .lightbox {
   max-width: 96vw;
@@ -317,5 +315,5 @@ footer {
 
 @media (max-width: 520px) {
   .figs { flex-direction: column; }
-  .figs figure, .figs.solo figure { flex: none; width: 100%; }
+  .figs figure { flex: none; width: 100%; }
 }
